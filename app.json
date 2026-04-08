@@ -1,0 +1,50 @@
+{
+  "expo": {
+    "name": "Flora",
+    "slug": "flora-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#fce4f0"
+    },
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "com.yourcompany.floraapp",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Used to scan QR codes",
+        "NSHealthShareUsageDescription": "Flora uses health data to improve cycle predictions"
+      }
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#fce4f0"
+      },
+      "package": "com.yourcompany.floraapp",
+      "permissions": ["RECEIVE_BOOT_COMPLETED", "VIBRATE"]
+    },
+    "web": {
+      "favicon": "./assets/favicon.png",
+      "bundler": "metro"
+    },
+    "plugins": [
+      "expo-router",
+      "expo-secure-store",
+      [
+        "expo-notifications",
+        {
+          "icon": "./assets/notification-icon.png",
+          "color": "#c85b8a"
+        }
+      ]
+    ],
+    "scheme": "flora",
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
